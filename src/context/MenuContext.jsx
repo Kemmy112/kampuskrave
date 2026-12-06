@@ -194,7 +194,7 @@ export function MenuProvider({ children }) {
 export function useMenu() {
   const ctx = useContext(MenuContext);
   if (!ctx) {
-    throw new Error('useMenu must be used within a MenuProvider');
+    throw new Error('useMenu must be used within MenuProvider');
   }
   return ctx;
 }
